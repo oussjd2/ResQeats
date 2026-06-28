@@ -1,10 +1,10 @@
-# backend-BlogsApp
+# ResQeats Backend
 
-Backend service for the `ResQeats` prototype. The API combines blog features with donation, inventory, supplier, beneficiary, complaint, and collection flows.
+Express API for ResQeats. The service combines blog/content features with donation, inventory, supplier, beneficiary, complaint, and collection flows.
 
-## What It Does
+## Features
 
-- CRUD for blog posts and comments
+- CRUD routes for blog posts and comments
 - Product, supplier, donation, and order management endpoints
 - Beneficiary and reclamation flows
 - File upload support for blog images
@@ -14,10 +14,10 @@ Backend service for the `ResQeats` prototype. The API combines blog features wit
 
 - Node.js
 - Express
-- MongoDB + Mongoose
+- MongoDB and Mongoose
 - Multer
 - Morgan
-- Docker / Docker Compose
+- Docker and Docker Compose
 
 ## Project Structure
 
@@ -70,17 +70,3 @@ docker compose up --build
 - `/reclamation`
 - `/autocollect`
 - `/user`
-
-## Current Status
-
-This repository is a working prototype. The API surface is broad, but the next improvements should be:
-
-- route validation
-- test coverage
-- endpoint documentation
-- environment configuration cleanup
-- tighter module naming consistency
-
-## Related Repository
-
-- `Flutter-blogsApp` is the client application that consumes this API.

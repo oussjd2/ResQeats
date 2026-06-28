@@ -1,13 +1,22 @@
 # ResQeats
 
-ResQeats is a full-stack prototype that combines a Flutter client with a Node.js and MongoDB backend. The product explores blog/content flows alongside food donation, inventory, supplier, beneficiary, complaint, and collection management features.
+ResQeats is a full-stack Flutter and Node.js application for food donation, inventory, supplier, beneficiary, complaint, collection, and content-management flows.
 
 ## Repository Structure
 
 ```text
-frontend/   Flutter application for dashboard and blog-oriented product screens
+frontend/   Flutter application for dashboard and content-management screens
 backend/    Express and MongoDB API for blog, donation, product, supplier, beneficiary, and user flows
 ```
+
+## Features
+
+- Blog post, comment, and vote flows
+- Product, supplier, donation, and order management APIs
+- Beneficiary, reclamation, and collection endpoints
+- File upload support for content images
+- Flutter dashboard and content screens
+- Docker Compose setup for local backend development
 
 ## Tech Stack
 
@@ -38,11 +47,3 @@ cd frontend
 flutter pub get
 flutter run --dart-define=RESQEATS_API_BASE_URL=http://127.0.0.1:5000
 ```
-
-## Current Status
-
-This is a prototype repository. It is useful as a portfolio sample for full-stack product breadth, Flutter UI work, REST API design, and MongoDB-backed CRUD flows. The next improvements should be endpoint validation, authentication hardening, automated tests, and screenshots of the main product flows.
-
-## Notes
-
-This monorepo replaces the older split repositories `Flutter-blogsApp` and `backend-BlogsApp` for recruiter-facing presentation.
